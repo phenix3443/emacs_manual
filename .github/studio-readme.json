@@ -1,0 +1,17 @@
+{
+  "title": "emacs_manual",
+  "description": "Emacs相关资料翻译",
+  "navigation": {
+    "项目介绍": "#overview",
+    "文档": "#documentation",
+    "许可": "#license",
+    "问题反馈": "https://github.com/phenix3443/emacs_manual/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/emacs_manual/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/emacs_manual"
+    }
+  ]
+}
